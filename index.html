@@ -1,0 +1,199 @@
+
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Yamaha MT-09 - Información y Características</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 780px;
+            margin: 2rem auto;
+            padding: 0 1.5rem;
+            background-color: #f5f7fa;
+            line-height: 1.7;
+        }
+        .contenido {
+            background: white;
+            padding: 2rem;
+            border-radius: 10px;
+            box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+        }
+        h1 {
+            text-align: center;
+            color: #2c3e50;
+            margin-bottom: 1.5rem;
+            font-size: 2rem;
+        }
+        .imagen-principal {
+            display: block;
+            max-width: 100%;
+            height: auto;
+            margin: 0 auto 1.8rem;
+            border-radius: 8px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+        }
+        p {
+            text-align: justify;
+            color: #333;
+            margin-bottom: 1.2rem;
+            font-size: 1rem;
+        }
+        h2 {
+            color: #2980b9;
+            margin: 1.8rem 0 1rem;
+            font-size: 1.4rem;
+            border-bottom: 1px solid #eee;
+            padding-bottom: 0.4rem;
+        }
+        /* Estilos del formulario */
+        form {
+            margin-top: 2.5rem;
+            padding-top: 1.8rem;
+            border-top: 1px solid #e0e0e0;
+        }
+        .campo {
+            margin-bottom: 1.4rem;
+        }
+        label {
+            display: block;
+            margin-bottom: 0.5rem;
+            font-weight: bold;
+            color: #2c3e50;
+        }
+        input, select, textarea {
+            width: 100%;
+            padding: 0.75rem;
+            border: 1px solid #bdc3c7;
+            border-radius: 5px;
+            font-size: 1rem;
+        }
+        .vista-previa {
+            max-width: 200px;
+            margin-top: 0.7rem;
+            border-radius: 6px;
+            border: 1px solid #eee;
+            display: none;
+        }
+        button {
+            background-color: #2980b9;
+            color: white;
+            padding: 0.9rem 1.8rem;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 1.1rem;
+            font-weight: bold;
+            width: 100%;
+        }
+        button:hover {
+            background-color: #2471a3;
+        }
+    </style>
+</head>
+<body>
+    <div class="contenido">
+        <!-- Título solicitado -->
+        <h1>Yamaha MT-09</h1>
+
+        <!-- Imagen principal -->
+        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9f/Yamaha_MT-09_2021.jpg/1200px-Yamaha_MT-09_2021.jpg" 
+             alt="Yamaha MT-09" 
+             class="imagen-principal">
+
+        <!-- Párrafo: Cuándo salió -->
+        <h2>Fecha de lanzamiento</h2>
+        <p>
+            La Yamaha MT-09 fue presentada oficialmente y lanzada al mercado por primera vez en el año <strong>2013</strong>, marcando el inicio de la serie MT conocida como “Master of Torque”. Desde entonces ha recibido varias actualizaciones generacionales: la segunda generación llegó en 2017, la tercera en 2021 y la versión más reciente se presentó en 2024, manteniendo siempre su esencia como motocicleta naked deportiva de alto rendimiento[        </p>
+
+        <!-- Párrafos: Características principales -->
+        <h2>Características principales</h2>
+        <p>
+            Su elemento más distintivo es su motor tricilíndrico de 4 tiempos, refrigerado por líquido, con una cilindrada de 889 cm³ en sus versiones más recientes. Este motor entrega una potencia aproximada de 119 caballos de fuerza y un par motor de 93 Nm, destacando por su respuesta inmediata y fuerza en todo el rango de revoluciones, lo que la hace muy ágil tanto en ciudad como en carreteras y curvas        </p>
+        <p>
+            Cuenta con un chasis de aluminio ligero que le otorga un peso reducido de unos 193 kilogramos con todos los fluidos, suspensión delantera invertida y trasera ajustable, frenos de disco con sistema ABS y tecnología de asistencia a la conducción como control de tracción y modos de potencia. Su diseño es agresivo y minimalista, con iluminación LED completa, tablero digital y una posición de manejo erguida que ofrece comodidad y control        </p>
+        <p>
+            Está clasificada como motocicleta deportiva desnuda, diseñada para ofrecer diversión, maniobrabilidad y rendimiento equilibrado. No está pensada para un uso exclusivo de trabajo, sino para disfrutar de la conducción, combinando potencia con facilidad de manejo para distintos tipos de trayectos.
+        </p>
+
+        <!-- Formulario para registrar información y subir foto -->
+        <form action="#" method="post" enctype="multipart/form-data">
+            <h2>Registro de información</h2>
+
+            <div class="campo">
+                <label for="registrador">Nombre de quien registra:</label>
+                <input type="text" id="registrador" name="registrador" placeholder="Ej: Alejandro Torres" required>
+            </div>
+
+            <div class="campo">
+                <label for="anio">Año de la unidad:</label>
+                <input type="number" id="anio" name="anio" min="2013" max="2026" placeholder="Ej: 2022" required>
+            </div>
+
+            <div class="campo">
+                <label for="versiones">Versión:</label>
+                <select id="versiones" name="versiones" required>
+                    <option value="">Selecciona una opción</option>
+                    <option value="estandar">Estándar</option>
+                    <option value="sp">Versión SP</option>
+                    <option value="modificada">Con modificaciones</option>
+                </select>
+            </div>
+
+            <div class="campo">
+                <label for="estado">Estado general:</label>
+                <select id="estado" name="estado" required>
+                    <option value="">Selecciona una opción</option>
+                    <option value="excelente">Excelente</option>
+                    <option value="bueno">Bueno</option>
+                    <option value="regular">Regular</option>
+                    <option value="en_mantenimiento">En mantenimiento</option>
+                </select>
+            </div>
+
+            <div class="campo">
+                <label for="kilometraje">Kilometraje aproximado:</label>
+                <input type="number" id="kilometraje" name="kilometraje" min="0" placeholder="Ej: 25000">
+            </div>
+
+            <div class="campo">
+                <label for="foto">Fotografía de la unidad:</label>
+                <input type="file" id="foto" name="foto" accept="image/png, image/jpeg, image/jpg">
+                <img id="vista_previa" class="vista-previa" alt="Vista previa de la Yamaha MT-09">
+                <p style="font-size: 0.85rem; color: #666; margin-top: 0.3rem;">Formatos permitidos: JPG, PNG</p>
+            </div>
+
+            <div class="campo">
+                <label for="observaciones">Observaciones adicionales:</label>
+                <textarea id="observaciones" name="observaciones" rows="4" 
+                          placeholder="Detalles como modificaciones, historial de servicio, cuidados especiales, etc."></textarea>
+            </div>
+
+            <button type="submit">Guardar información</button>
+        </form>
+    </div>
+
+    <!-- Script para vista previa de imagen -->
+    <script>
+        const entradaFoto = document.getElementById('foto');
+        const imagenVista = document.getElementById('vista_previa');
+
+        entradaFoto.addEventListener('change', function() {
+            const archivo = this.files[0];
+            if (archivo) {
+                const lector = new FileReader();
+                lector.onload = function(e) {
+                    imagenVista.src = e.target.result;
+                    imagenVista.style.display = 'block';
+                };
+                lector.readAsDataURL(archivo);
+            }
+        });
+    </script>
+</body>
+</html>
